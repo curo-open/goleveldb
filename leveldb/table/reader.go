@@ -16,14 +16,14 @@ import (
 
 	"github.com/golang/snappy"
 
-	"github.com/syndtr/goleveldb/leveldb/cache"
-	"github.com/syndtr/goleveldb/leveldb/comparer"
-	"github.com/syndtr/goleveldb/leveldb/errors"
-	"github.com/syndtr/goleveldb/leveldb/filter"
-	"github.com/syndtr/goleveldb/leveldb/iterator"
-	"github.com/syndtr/goleveldb/leveldb/opt"
-	"github.com/syndtr/goleveldb/leveldb/storage"
-	"github.com/syndtr/goleveldb/leveldb/util"
+	"github.com/curo-open/goleveldb/leveldb/cache"
+	"github.com/curo-open/goleveldb/leveldb/comparer"
+	"github.com/curo-open/goleveldb/leveldb/errors"
+	"github.com/curo-open/goleveldb/leveldb/filter"
+	"github.com/curo-open/goleveldb/leveldb/iterator"
+	"github.com/curo-open/goleveldb/leveldb/opt"
+	"github.com/curo-open/goleveldb/leveldb/storage"
+	"github.com/curo-open/goleveldb/leveldb/util"
 )
 
 // Reader errors.

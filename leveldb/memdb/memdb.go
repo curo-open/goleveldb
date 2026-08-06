@@ -11,10 +11,10 @@ import (
 	"math/rand"
 	"sync"
 
-	"github.com/syndtr/goleveldb/leveldb/comparer"
-	"github.com/syndtr/goleveldb/leveldb/errors"
-	"github.com/syndtr/goleveldb/leveldb/iterator"
-	"github.com/syndtr/goleveldb/leveldb/util"
+	"github.com/curo-open/goleveldb/leveldb/comparer"
+	"github.com/curo-open/goleveldb/leveldb/errors"
+	"github.com/curo-open/goleveldb/leveldb/iterator"
+	"github.com/curo-open/goleveldb/leveldb/util"
 )
 
 // Common errors.

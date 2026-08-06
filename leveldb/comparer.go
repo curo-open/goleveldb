@@ -7,7 +7,7 @@
 package leveldb
 
 import (
-	"github.com/syndtr/goleveldb/leveldb/comparer"
+	"github.com/curo-open/goleveldb/leveldb/comparer"
 )
 
 type iComparer struct {

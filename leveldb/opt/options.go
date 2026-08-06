@@ -10,9 +10,9 @@ package opt
 import (
 	"math"
 
-	"github.com/syndtr/goleveldb/leveldb/cache"
-	"github.com/syndtr/goleveldb/leveldb/comparer"
-	"github.com/syndtr/goleveldb/leveldb/filter"
+	"github.com/curo-open/goleveldb/leveldb/cache"
+	"github.com/curo-open/goleveldb/leveldb/comparer"
+	"github.com/curo-open/goleveldb/leveldb/filter"
 )
 
 const (

@@ -11,9 +11,9 @@ import (
 
 	. "github.com/onsi/ginkgo"
 
-	"github.com/syndtr/goleveldb/leveldb/comparer"
-	. "github.com/syndtr/goleveldb/leveldb/iterator"
-	"github.com/syndtr/goleveldb/leveldb/testutil"
+	"github.com/curo-open/goleveldb/leveldb/comparer"
+	. "github.com/curo-open/goleveldb/leveldb/iterator"
+	"github.com/curo-open/goleveldb/leveldb/testutil"
 )
 
 type keyValue struct {
