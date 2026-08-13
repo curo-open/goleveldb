@@ -9,8 +9,8 @@ import (
 	"time"
 
 	"github.com/onsi/gomega"
-	"github.com/syndtr/goleveldb/leveldb/storage"
-	"github.com/syndtr/goleveldb/leveldb/testutil"
+	"github.com/curo-open/goleveldb/leveldb/storage"
+	"github.com/curo-open/goleveldb/leveldb/testutil"
 )
 
 type testFileRec struct {

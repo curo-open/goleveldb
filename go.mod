@@ -1,4 +1,4 @@
-module github.com/syndtr/goleveldb
+module github.com/curo-open/goleveldb
 
 go 1.14
 

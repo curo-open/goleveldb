@@ -4,8 +4,8 @@ import (
 	"encoding/binary"
 	"fmt"
 
-	"github.com/syndtr/goleveldb/leveldb/errors"
-	"github.com/syndtr/goleveldb/leveldb/storage"
+	"github.com/curo-open/goleveldb/leveldb/errors"
+	"github.com/curo-open/goleveldb/leveldb/storage"
 )
 
 type ErrIkeyCorrupted struct {

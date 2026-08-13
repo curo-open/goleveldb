@@ -7,7 +7,7 @@
 package leveldb
 
 import (
-	"github.com/syndtr/goleveldb/leveldb/errors"
+	"github.com/curo-open/goleveldb/leveldb/errors"
 )
 
 // Common errors.

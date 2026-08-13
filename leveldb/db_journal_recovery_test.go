@@ -15,8 +15,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/syndtr/goleveldb/leveldb/journal"
-	"github.com/syndtr/goleveldb/leveldb/opt"
+	"github.com/curo-open/goleveldb/leveldb/journal"
+	"github.com/curo-open/goleveldb/leveldb/opt"
 )
 
 // Regression tests for journal recovery dropping records that the reference

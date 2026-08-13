@@ -12,8 +12,8 @@ import (
 	"io"
 	"strings"
 
-	"github.com/syndtr/goleveldb/leveldb/errors"
-	"github.com/syndtr/goleveldb/leveldb/storage"
+	"github.com/curo-open/goleveldb/leveldb/errors"
+	"github.com/curo-open/goleveldb/leveldb/storage"
 )
 
 type byteReader interface {

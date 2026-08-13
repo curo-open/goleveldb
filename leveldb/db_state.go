@@ -11,9 +11,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/syndtr/goleveldb/leveldb/journal"
-	"github.com/syndtr/goleveldb/leveldb/memdb"
-	"github.com/syndtr/goleveldb/leveldb/storage"
+	"github.com/curo-open/goleveldb/leveldb/journal"
+	"github.com/curo-open/goleveldb/leveldb/memdb"
+	"github.com/curo-open/goleveldb/leveldb/storage"
 )
 
 var (
